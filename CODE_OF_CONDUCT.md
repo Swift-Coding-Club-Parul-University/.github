@@ -2,7 +2,7 @@
 
 ## 1. Our Commitment
 
-The Swift Coding Club at Parul University aims to provide a welcoming, respectful and supportive environment where students can learn, build, experiment and collaborate.
+The Swift Coding Club at Parul University aims to provide a welcoming, respectful and supportive environment where students can learn, build, test and collaborate.
 
 We bring together students with different academic backgrounds, technical abilities and levels of experience. Some members may have already worked with Swift and SwiftUI, while others may be writing their first lines of code. Everyone should have the opportunity to learn, contribute and participate without feeling judged or unwelcome.
 
@@ -66,11 +66,12 @@ Anyone who experiences or witnesses behaviour that violates this Code of Conduct
 
 **Primary contact:**
 
-Prof. Umang Panchal  
-Faculty Coordinator, Swift Coding Club  
+Prof. Umang Panchal
+Apple Authorised Trainer, Swift Coding Club
 Parul University
+Email: aatce@paruluniversity.ac.in
 
-Members can approach him directly or contact him through an official university communication channel. A confirmed reporting email or contact link should be added here before this document is published.
+Members can also approach him directly.
 
 **If the faculty coordinator is unavailable:**
 
